@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Tax Shelter | Professional Tax & Accounting Services | Athens, GA</title>
+    <meta name="description" content="The Tax Shelter offers professional tax preparation, accounting, and business services in Athens, Georgia. Experienced CPAs serving individuals and businesses since 1985.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'shelter-blue': '#1e3a5f',
+                        'shelter-gold': '#c9a227',
+                        'shelter-light': '#f8f9fa',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Open Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Merriweather', serif; }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-shelter-blue text-white sticky top-0 z-50 shadow-lg">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <a href="#" class="text-2xl font-bold">The Tax Shelter</a>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#services" class="hover:text-shelter-gold transition">Services</a>
+                    <a href="#team" class="hover:text-shelter-gold transition">Our Team</a>
+                    <a href="#ai-consulting" class="hover:text-shelter-gold transition">AI Consulting</a>
+                    <a href="#resources" class="hover:text-shelter-gold transition">Resources</a>
+                    <a href="#contact" class="hover:text-shelter-gold transition">Contact</a>
+                    <a href="https://taxdome.com" target="_blank" class="bg-shelter-gold text-shelter-blue px-4 py-2 rounded font-semibold hover:bg-yellow-500 transition">Client Portal</a>
+                </div>
+                <!-- Mobile menu button -->
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <!-- Mobile menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <a href="#services" class="block py-2 hover:text-shelter-gold">Services</a>
+                <a href="#team" class="block py-2 hover:text-shelter-gold">Our Team</a>
+                <a href="#ai-consulting" class="block py-2 hover:text-shelter-gold">AI Consulting</a>
+                <a href="#resources" class="block py-2 hover:text-shelter-gold">Resources</a>
+                <a href="#contact" class="block py-2 hover:text-shelter-gold">Contact</a>
+                <a href="https://taxdome.com" target="_blank" class="inline-block mt-2 bg-shelter-gold text-shelter-blue px-4 py-2 rounded font-semibold">Client Portal</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-shelter-blue to-blue-900 text-white py-20">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Professional Tax & Accounting Services</h1>
+            <p class="text-xl md:text-2xl mb-8 text-blue-100">Serving Athens, Georgia and beyond since 1985</p>
+            <p class="text-lg max-w-3xl mx-auto mb-10 text-blue-100">
+                At The Tax Shelter, we simplify the tax process for individuals and businesses alike. 
+                Our experienced team ensures accuracy, maximizes your deductions, and provides the peace of mind you deserve.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#team" class="bg-shelter-gold text-shelter-blue px-8 py-3 rounded-lg font-semibold text-lg hover:bg-yellow-500 transition">Schedule an Appointment</a>
+                <a href="https://taxdome.com" target="_blank" class="border-2 border-white px-8 py-3 rounded-lg font-semibold text-lg hover:bg-white hover:text-shelter-blue transition">Client Portal Login</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-shelter-light">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-shelter-blue">Our Services</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition">
+                    <div class="text-shelter-gold text-4xl mb-4">📋</div>
+                    <h3 class="text-xl font-bold mb-3 text-shelter-blue">Income Tax Services</h3>
+                    <p class="text-gray-600">Individual, federal, state, and business taxes. Electronic filing, tax problem resolution, estates, and trusts.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition">
+                    <div class="text-shelter-gold text-4xl mb-4">📊</div>
+                    <h3 class="text-xl font-bold mb-3 text-shelter-blue">Full Service Accounting</h3>
+                    <p class="text-gray-600">Complete bookkeeping and accounting for businesses of any size. Let us handle your finances while you focus on growth.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition">
+                    <div class="text-shelter-gold text-4xl mb-4">🏢</div>
+                    <h3 class="text-xl font-bold mb-3 text-shelter-blue">Business Formation</h3>
+                    <p class="text-gray-600">LLC setup, entity selection, and new business consulting. Start your business on the right foundation.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition">
+                    <div class="text-shelter-gold text-4xl mb-4">🌾</div>
+                    <h3 class="text-xl font-bold mb-3 text-shelter-blue">Farm & Agricultural Tax</h3>
+                    <p class="text-gray-600">Specialized tax services for farmers and agricultural businesses with unique tax situations.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition">
+                    <div class="text-shelter-gold text-4xl mb-4">🌐</div>
+                    <h3 class="text-xl font-bold mb-3 text-shelter-blue">ITIN Services</h3>
+                    <p class="text-gray-600">ITIN applications and business tax services for individuals requiring Individual Taxpayer Identification Numbers.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition">
+                    <div class="text-shelter-gold text-4xl mb-4">🤖</div>
+                    <h3 class="text-xl font-bold mb-3 text-shelter-blue">AI Consulting</h3>
+                    <p class="text-gray-600">Help your business leverage artificial intelligence. Training, implementation strategy, and employee presentations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-16">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4 text-shelter-blue">Meet Our Team</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Click on a team member to schedule an appointment through their Calendly link.</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Ken Lill -->
+                <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg transition">
+                    <div class="w-24 h-24 bg-shelter-blue rounded-full mx-auto mb-4 flex items-center justify-center text-white text-3xl font-bold">KL</div>
+                    <h3 class="text-xl font-bold text-center text-shelter-blue">Ken Lill, CPA</h3>
+                    <p class="text-shelter-gold text-center font-semibold mb-3">Managing Partner</p>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Specializing in new business formation, estates and trusts, and strategic tax planning. 
+                        Ken also leads our AI consulting practice, helping businesses embrace modern technology to streamline operations.
+                    </p>
+                    <div class="flex flex-wrap gap-2 justify-center mb-4">
+                        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">New Business Setup</span>
+                        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Estates & Trusts</span>
+                        <span class="bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded">AI Consulting</span>
+                    </div>
+                    <a href="#" class="block text-center bg-shelter-blue text-white py-2 rounded hover:bg-blue-800 transition">Schedule with Ken</a>
+                </div>
+
+                <!-- Georgianna Lill -->
+                <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg transition">
+                    <div class="w-24 h-24 bg-shelter-blue rounded-full mx-auto mb-4 flex items-center justify-center text-white text-3xl font-bold">GL</div>
+                    <h3 class="text-xl font-bold text-center text-shelter-blue">Georgianna Lill, CPA</h3>
+                    <p class="text-shelter-gold text-center font-semibold mb-3">Partner</p>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Expert in complex tax situations, larger business entities, and estate planning. 
+                        Georgianna brings decades of experience to even the most challenging tax scenarios.
+                    </p>
+                    <div class="flex flex-wrap gap-2 justify-center mb-4">
+                        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Complex Returns</span>
+                        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Large Businesses</span>
+                        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Estates & Trusts</span>
+                    </div>
+                    <a href="#" class="block text-center bg-shelter-blue text-white py-2 rounded hover:bg-blue-800 transition">Schedule with Georgianna</a>
+                </div>
+
+                <!-- John Lill -->
+                <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg transition">
+                    <div class="w-24 h-24 bg-shelter-blue rounded-full mx-auto mb-4 flex items-center justify-center text-white text-3xl font-bold">JL</div>
+                    <h3 class="text-xl font-bold text-center text-shelter-blue">John Lill, CPA</h3>
+                    <p class="text-shelter-gold text-center font-semibold mb-3">Tax Professional</p>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Focused on established small businesses, John understands the unique challenges of running and growing a company. 
+                        He helps business owners navigate tax obligations while maximizing opportunities.
+                    </p>
+                    <div class="flex flex-wrap gap-2 justify-center mb-4">
+                        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Small Business</span>
+                        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Business Growth</span>
+                    </div>
+                    <a href="#" class="block text-center bg-shelter-blue text-white py-2 rounded hover:bg-blue-800 transition">Schedule with John</a>
+                </div>
+
+                <!-- Tom Parkman -->
+                <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg transition">
+                    <div class="w-24 h-24 bg-shelter-blue rounded-full mx-auto mb-4 flex items-center justify-center text-white text-3xl font-bold">TP</div>
+                    <h3 class="text-xl font-bold text-center text-shelter-blue">Tom Parkman</h3>
+                    <p class="text-shelter-gold text-center font-semibold mb-3">Tax Professional</p>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Tom specializes in individual tax returns with a keen eye for maximizing refunds. 
+                        His thorough approach ensures clients receive every deduction and credit they're entitled to.
+                    </p>
+                    <div class="flex flex-wrap gap-2 justify-center mb-4">
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Individual Returns</span>
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Maximize Refunds</span>
+                    </div>
+                    <a href="#" class="block text-center bg-shelter-blue text-white py-2 rounded hover:bg-blue-800 transition">Schedule with Tom</a>
+                </div>
+
+                <!-- Gail Daniels -->
+                <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg transition">
+                    <div class="w-24 h-24 bg-shelter-blue rounded-full mx-auto mb-4 flex items-center justify-center text-white text-3xl font-bold">GD</div>
+                    <h3 class="text-xl font-bold text-center text-shelter-blue">Gail Daniels</h3>
+                    <p class="text-shelter-gold text-center font-semibold mb-3">Tax Professional</p>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Gail is our agricultural tax specialist, serving the farming community with expertise in farm income, 
+                        equipment depreciation, and the unique tax considerations that come with agricultural operations.
+                    </p>
+                    <div class="flex flex-wrap gap-2 justify-center mb-4">
+                        <span class="bg-amber-100 text-amber-800 text-xs px-2 py-1 rounded">Farm & Agriculture</span>
+                        <span class="bg-amber-100 text-amber-800 text-xs px-2 py-1 rounded">Rural Business</span>
+                    </div>
+                    <a href="#" class="block text-center bg-shelter-blue text-white py-2 rounded hover:bg-blue-800 transition">Schedule with Gail</a>
+                </div>
+
+                <!-- Jenny Delgado -->
+                <div class="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg transition">
+                    <div class="w-24 h-24 bg-shelter-blue rounded-full mx-auto mb-4 flex items-center justify-center text-white text-3xl font-bold">JD</div>
+                    <h3 class="text-xl font-bold text-center text-shelter-blue">Jenny Delgado</h3>
+                    <p class="text-shelter-gold text-center font-semibold mb-3">Tax Professional</p>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Jenny specializes in ITIN applications and business tax services for entrepreneurs who need 
+                        Individual Taxpayer Identification Numbers. Bilingual services available.
+                    </p>
+                    <div class="flex flex-wrap gap-2 justify-center mb-4">
+                        <span class="bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded">ITIN Applications</span>
+                        <span class="bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded">Business Tax</span>
+                    </div>
+                    <a href="#" class="block text-center bg-shelter-blue text-white py-2 rounded hover:bg-blue-800 transition">Schedule with Jenny</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Consulting Section -->
+    <section id="ai-consulting" class="py-16 bg-gradient-to-br from-purple-900 to-shelter-blue text-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">AI Consulting for Business</h2>
+                    <p class="text-lg mb-6 text-purple-100">
+                        Artificial intelligence is transforming how businesses operate. Don't get left behind — 
+                        let us help you understand and implement AI solutions that make sense for your organization.
+                    </p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <span class="text-shelter-gold mr-3">✓</span>
+                            <span><strong>Introduction to AI</strong> — Understand what AI can (and can't) do for your business</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-shelter-gold mr-3">✓</span>
+                            <span><strong>Implementation Strategy</strong> — Practical roadmap for adopting AI tools</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-shelter-gold mr-3">✓</span>
+                            <span><strong>Employee Training</strong> — Presentations and workshops for your team</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-shelter-gold mr-3">✓</span>
+                            <span><strong>Workflow Automation</strong> — Identify opportunities to streamline operations</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="inline-block bg-shelter-gold text-shelter-blue px-8 py-3 rounded-lg font-semibold hover:bg-yellow-500 transition">Learn More</a>
+                </div>
+                <div class="text-center">
+                    <div class="text-9xl">🤖</div>
+                    <p class="text-purple-200 mt-4 italic">"The best time to start with AI was yesterday. The second best time is now."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="py-16 bg-shelter-light">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-shelter-blue">Helpful Resources</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- IRS Resources -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-4 text-shelter-blue flex items-center">
+                        <span class="mr-2">🏛️</span> IRS Resources
+                    </h3>
+                    <ul class="space-y-3">
+                        <li><a href="https://www.irs.gov/refunds" target="_blank" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> Where's My Refund?
+                        </a></li>
+                        <li><a href="https://www.irs.gov/forms-pubs" target="_blank" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> IRS Forms & Publications
+                        </a></li>
+                        <li><a href="https://www.irs.gov/payments" target="_blank" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> Make a Payment to the IRS
+                        </a></li>
+                        <li><a href="https://www.irs.gov/filing/free-file-do-your-federal-taxes-for-free" target="_blank" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> IRS Free File
+                        </a></li>
+                        <li><a href="https://www.irs.gov/forms-pubs/extension-of-time-to-file-your-tax-return" target="_blank" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> File a Tax Extension
+                        </a></li>
+                    </ul>
+                </div>
+
+                <!-- Georgia Resources -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-4 text-shelter-blue flex items-center">
+                        <span class="mr-2">🍑</span> Georgia Resources
+                    </h3>
+                    <ul class="space-y-3">
+                        <li><a href="https://dor.georgia.gov/check-my-refund-status" target="_blank" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> Georgia Refund Status
+                        </a></li>
+                        <li><a href="https://dor.georgia.gov/" target="_blank" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> Georgia Department of Revenue
+                        </a></li>
+                        <li><a href="https://sos.ga.gov/corporations-division" target="_blank" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> Georgia Secretary of State (Business Filings)
+                        </a></li>
+                        <li><a href="https://gtc.dor.ga.gov/" target="_blank" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> Georgia Tax Center
+                        </a></li>
+                    </ul>
+                </div>
+
+                <!-- Client Resources -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-4 text-shelter-blue flex items-center">
+                        <span class="mr-2">📁</span> Client Resources
+                    </h3>
+                    <ul class="space-y-3">
+                        <li><a href="https://taxdome.com" target="_blank" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> TaxDome Client Portal (Upload Documents)
+                        </a></li>
+                        <li><a href="#team" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> Schedule an Appointment
+                        </a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> Make a Payment
+                        </a></li>
+                    </ul>
+                </div>
+
+                <!-- Business Resources -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-4 text-shelter-blue flex items-center">
+                        <span class="mr-2">💼</span> Business Resources
+                    </h3>
+                    <ul class="space-y-3">
+                        <li><a href="https://www.sba.gov/" target="_blank" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> Small Business Administration
+                        </a></li>
+                        <li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online" target="_blank" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> Apply for an EIN
+                        </a></li>
+                        <li><a href="https://www.irs.gov/individuals/international-taxpayers/taxpayer-identification-numbers-tin" target="_blank" class="text-blue-600 hover:underline flex items-center">
+                            <span class="mr-2">→</span> ITIN Information
+                        </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social/News Section (Placeholder) -->
+    <section id="news" class="py-16">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4 text-shelter-blue">Latest Updates</h2>
+            <p class="text-center text-gray-600 mb-8">Follow us on social media for tax tips, news, and updates.</p>
+            
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="text-4xl hover:scale-110 transition" title="Facebook">📘</a>
+                <a href="#" class="text-4xl hover:scale-110 transition" title="Instagram">📸</a>
+                <a href="#" class="text-4xl hover:scale-110 transition" title="LinkedIn">💼</a>
+            </div>
+            
+            <!-- Placeholder for future social feed integration -->
+            <div class="bg-gray-100 rounded-lg p-8 text-center text-gray-500">
+                <p>Social media feed coming soon!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-shelter-blue text-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Contact Us</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div>
+                    <div class="text-4xl mb-4">📍</div>
+                    <h3 class="font-bold text-xl mb-2">Address</h3>
+                    <p class="text-blue-100">630 Hawthorne Ave<br>Athens, GA 30606</p>
+                </div>
+                <div>
+                    <div class="text-4xl mb-4">📞</div>
+                    <h3 class="font-bold text-xl mb-2">Phone</h3>
+                    <p class="text-blue-100"><a href="tel:706-353-1711" class="hover:text-shelter-gold">(706) 353-1711</a></p>
+                    <p class="text-blue-100 mt-2"><a href="mailto:ken@thetaxshelter.com" class="hover:text-shelter-gold">ken@thetaxshelter.com</a></p>
+                </div>
+                <div>
+                    <div class="text-4xl mb-4">🕐</div>
+                    <h3 class="font-bold text-xl mb-2">Hours</h3>
+                    <p class="text-blue-100 text-sm">
+                        <strong>Tax Season (Jan–Apr)</strong><br>
+                        Mon–Fri: 8:30 AM – 7:00 PM<br>
+                        Sat: 9:00 AM – 2:00 PM
+                    </p>
+                    <p class="text-blue-100 text-sm mt-2">
+                        <strong>Off Season (May–Dec)</strong><br>
+                        Mon–Thu: 8:30 AM – 5:00 PM<br>
+                        Fri: 8:30 AM – 12:00 PM
+                    </p>
+                </div>
+            </div>
+
+            <!-- Google Map Embed Placeholder -->
+            <div class="mt-12">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3308.8!2d-83.38!3d33.96!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDU3JzM2LjAiTiA4M8KwMjInNDguMCJX!5e0!3m2!1sen!2sus!4v1234567890"
+                    width="100%" 
+                    height="300" 
+                    style="border:0; border-radius: 8px;" 
+                    allowfullscreen="" 
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p>&copy; 2026 The Tax Shelter. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white">Privacy Policy</a>
+                    <a href="#" class="hover:text-white">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
